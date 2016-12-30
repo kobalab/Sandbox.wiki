@@ -1,1 +1,1 @@
-Welcome to the Sandbox wiki!
+Welcome to the [Sandbox] wiki!
